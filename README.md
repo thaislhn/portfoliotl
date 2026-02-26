@@ -154,7 +154,7 @@ npm run preview   # Prévisualiser le build de production
 3. **Connecter le projet local avec GitHub**
    ```bash
    # Remplacer "votre-username" et "portfolio-3d" par vos infos
-   git remote add origin https://github.com/votre-username/portfolio-3d.git
+   git remote add origin https://github.com/thaislhn/portfoliotl.git
    
    # Vérifier la connexion
    git remote -v
